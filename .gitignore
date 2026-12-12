@@ -1,0 +1,11 @@
+# Python virtual environments & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyCharm local workspace state
+.idea/workspace.xml
+.idea/shelf/
+.idea/httpRequests/
