@@ -57,7 +57,7 @@ Type, 4 for the next question.''')
             qst4 = input("What is the name of Nigeria's current President? [First name, then last name]? President ").lower()
             if "tinubu" in qst4:
                 print(f'''Nigeria's current president is '{qst4})' 
-Type '5' to exit the game.''')
+Type '5' for next question.''')
                 break
             else:
                 print("That's wrong, please try again...")
@@ -66,10 +66,32 @@ Type '5' to exit the game.''')
             qst5 = input("Who is the current president of United States of America? President ").lower()
             if "trump" in qst5:
                 print(f'''{qst5} is the current president of the United States of America.
+Type '6' for next question.''')
+                break
+            else:
+                print("That's wrong, please try again...")
+    if game == "6":
+        while True:
+            try:
+                qst6 = int(input('''How many fingers are there on the human body?
+    (a) 10   (b) 20   (c) 30   (d) 4
+> '''))
+            except ValueError:
+                print("Please enter a number.")
+                continue
+            if qst6 == 10:
+                print(f'''There are {qst6} fingers on the human body.
 Type 'quit' to exit the game.''')
                 break
             else:
                 print("That's wrong, please try again...")
+    if game == "help":
+        print('''
+start - To start the game
+quit - To exit the game''')
+    if game == "h":
+            print('''start - To start the game
+quit - To exit the game''')
     if game == "quit":
         print("Thank you for playing!")
         break
