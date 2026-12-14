@@ -1,7 +1,7 @@
 game = ""
 
 while game.lower() != "quit":
-    game = input("> ").lower()
+    game = input("> ").upper().lower() 
 
     if game == "start":
         name = input("What is your name? ")
@@ -89,7 +89,7 @@ Type 'quit' to exit the game.''')
         print('''
 start - To start the game
 quit - To exit the game''')
-    if game == "h":
+    elif game == "h":
             print('''start - To start the game
 quit - To exit the game''')
     if game == "quit":
